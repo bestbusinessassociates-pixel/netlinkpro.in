@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+
+# System / OS files
+.DS_Store
+Thumbs.db
+
+# PHP/Web uploads (optional, but good practice to ignore)
+uploads/associates/
+uploads/customers/
+uploads/prospects/

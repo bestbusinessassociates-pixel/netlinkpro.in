@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NetLinkPro - Enterprise MLM Software & compensation plan Solutions. Custom binary, matrix, and unilevel engines, replicated distributor websites, real-time genealogy trees, and secure automated payouts.">
+    <meta name="keywords" content="MLM Software, Network Marketing Platform, Binary Plan Engine, Genealogy Downline, Unilevel MLM Software, Replicated Website, NetLinkPro">
+    <title>NetLinkPro | Enterprise MLM & Network Marketing Software Solutions</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="app.js"></script>
+</head>
+<body>
+
+    <!-- FLOATING GLOWING BACKGROUND ORBS -->
+    <div class="glowing-orbs-container">
+        <div class="glowing-orb orb-1"></div>
+        <div class="glowing-orb orb-2"></div>
+        <div class="glowing-orb orb-3"></div>
+    </div>
+
+    <!-- INTERACTIVE BACKGROUND FOR HERO -->
+    <canvas id="network-canvas"></canvas>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Net<span>Link</span>Pro</a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="/login.php" class="btn-login">Login</a>
+            </div>
+
+            <div class="nav-actions">
+                <!-- Live status widget -->
+                <div class="status-widget">
+                    <span class="status-dot"></span>
+                    <span>System Active</span>
+                </div>
+                
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+ 
+                <!-- Mobile Menu Button -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">Enterprise MLM & Network Marketing Software</span>
+            <h1>Complete Platform for <br><span class="highlight">Network Marketing Business</span></h1>
+            <p>Empower your distributors with high-performance MLM compensation plan engines, real-time genealogy trees, secure payment gateways, and automated payout systems designed for hyper-growth.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn-primary-gradient">Get Started</a>
+                <a href="#services" class="btn-outline">Explore Platform</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-section reveal">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <h3 class="stat-number" data-target="1M+">0</h3>
+                    <p class="stat-label">Distributors Managed</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">💼</div>
+                <div class="stat-info">
+                    <h3 class="stat-number" data-target="100M+">0</h3>
+                    <p class="stat-label">Transactions Processed</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🕒</div>
+                <div class="stat-info">
+                    <h3 class="stat-number" data-target="24/7">24/7</h3>
+                    <p class="stat-label">System Support</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🚀</div>
+                <div class="stat-info">
+                    <h3 class="stat-number" data-target="99.99%">0%</h3>
+                    <p class="stat-label">Uptime Guaranteed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section reveal" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Expertise We Offer</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <div class="title-bar"></div>
+                <p class="section-desc">We develop high-performance software systems and compensation engines tailored to support your distributor network.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-service="network">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="16" width="6" height="6" rx="1"></rect>
+                            <rect x="16" y="16" width="6" height="6" rx="1"></rect>
+                            <rect x="9" y="2" width="6" height="6" rx="1"></rect>
+                            <path d="M12 8v8M5 16v-4h14v4"></path>
+                        </svg>
+                    </div>
+                    <h3>MLM Compensation Engines</h3>
+                    <p>Custom binary, matrix, unilevel, and hybrid plan engines configured with 100% mathematical precision and real-time calculations.</p>
+                    <button class="btn-text-link">Learn More &rarr;</button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card" data-service="wifi">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Genealogy Downline Tree</h3>
+                    <p>Interactive, responsive graphical downline viewers showing placement tree structures, sponsor lines, and rank advancements.</p>
+                    <button class="btn-text-link">Learn More &rarr;</button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card" data-service="cctv">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3>Replicated Member Portals</h3>
+                    <p>Personalized lead capture sites and back-office sales dashboards automatically generated for every single distributor.</p>
+                    <button class="btn-text-link">Learn More &rarr;</button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card" data-service="cabling">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="12" rx="2"></rect>
+                            <path d="M12 11V7M12 7H8M12 7h4M12 11h-4m4 0h4M2 16h20M7 20h10"></path>
+                        </svg>
+                    </div>
+                    <h3>Commission & Payout Engine</h3>
+                    <p>Automated PV/BV calculations, real-time distributor wallet updates, and secure gateway integrations for payouts.</p>
+                    <button class="btn-text-link">Learn More &rarr;</button>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card" data-service="support">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </div>
+                    <h3>E-Commerce & PV-BV Store</h3>
+                    <p>Seamlessly integrated shopping cart supporting auto-ship setup, member discount pricing, and live points allocation.</p>
+                    <button class="btn-text-link">Learn More &rarr;</button>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card" data-service="cloud">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3>Distributor CRM & Training</h3>
+                    <p>Lead managers, marketing funnels, email broadcast networks, and learning management systems for your members.</p>
+                    <button class="btn-text-link">Learn More &rarr;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Why NetLinkPro</span>
+                <h2 class="section-title">Enterprise Architecture Built for Hyper-Scale</h2>
+                <div class="title-bar"></div>
+            </div>
+            
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">⚡</div>
+                    <h4>99.99% Platform Uptime</h4>
+                    <p>Engineered on high-performance cloud networks, keeping your member portals active and responsive round the clock.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🛡️</div>
+                    <h4>Anti-Tamper Security</h4>
+                    <p>State-of-the-art database constraints, transaction locks, and SQL injection protection safeguarding downline trees.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🤝</div>
+                    <h4>Expert MLM Consultants</h4>
+                    <p>Speak directly with our software architects who understand complex compensation rules and payout gateways.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">💰</div>
+                    <h4>Cost-Effective SaaS Model</h4>
+                    <p>Pay as you grow. Flexible plans designed for startups and massive corporate networks without high upfront overheads.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRANDS TICKER -->
+    <section class="ticker-section reveal">
+        <div class="container">
+            <h3 class="ticker-title">Supported Integrations & Payment Gateways</h3>
+            <div class="ticker-wrapper">
+                <div class="ticker-track">
+                    <!-- Duplicate list to allow seamless infinite scrolling loop -->
+                    <div class="ticker-item"><span>Stripe Billing</span></div>
+                    <div class="ticker-item"><span>PayPal Checkout</span></div>
+                    <div class="ticker-item"><span>Razorpay India</span></div>
+                    <div class="ticker-item"><span>USDT / TRC-20</span></div>
+                    <div class="ticker-item"><span>Authorize.Net</span></div>
+                    <div class="ticker-item"><span>Salesforce CRM</span></div>
+                    <div class="ticker-item"><span>Amazon Web Services</span></div>
+                    <div class="ticker-item"><span>Twilio Messaging</span></div>
+                    <!-- Duplicates -->
+                    <div class="ticker-item"><span>Stripe Billing</span></div>
+                    <div class="ticker-item"><span>PayPal Checkout</span></div>
+                    <div class="ticker-item"><span>Razorpay India</span></div>
+                    <div class="ticker-item"><span>USDT / TRC-20</span></div>
+                    <div class="ticker-item"><span>Authorize.Net</span></div>
+                    <div class="ticker-item"><span>Salesforce CRM</span></div>
+                    <div class="ticker-item"><span>Amazon Web Services</span></div>
+                    <div class="ticker-item"><span>Twilio Messaging</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section reveal" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-img-box">
+                    <div class="about-graphic">
+                        <div class="circle circle-1"></div>
+                        <div class="circle circle-2"></div>
+                        <div class="circle circle-3"></div>
+                        <div class="graphic-center">NLP</div>
+                    </div>
+                </div>
+                <div class="about-text-content">
+                    <span class="sub-title">Learn About Us</span>
+                    <h2>India's Leading MLM Software Developers</h2>
+                    <p>NetLinkPro has been at the forefront of engineering robust, scalable, and secure Network Marketing software solutions in India. We design complex compensation plan engines, real-time genealogy trackers, and secure wallet systems.</p>
+                    <p>Our core philosophy is simple: MLM software must be fast, accurate, and completely secure. By using modern web frameworks, secure databases, and auto-scaling cloud servers, we help you scale your network without worry.</p>
+                    
+                    <div class="about-badges">
+                        <span class="about-badge">Compensation Experts</span>
+                        <span class="about-badge">Anti-Fraud Auditing</span>
+                        <span class="about-badge">Pan-India Support</span>
+                        <span class="about-badge">SLA Payout Guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section reveal" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Frequently Asked Questions</span>
+                <h2 class="section-title">Common Queries Answered</h2>
+                <div class="title-bar"></div>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Which MLM compensation plans do you support?
+                        <span class="faq-icon-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        We support all major compensation plans including Binary, Matrix, Unilevel, Board, Hybrid, and fully custom plan architectures. Our payout engine is custom-configured to compute commission rules with 100% mathematical precision.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Is the genealogy database secure against tampering or fraud?
+                        <span class="faq-icon-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely. We use strict database transaction locks, cryptographic trail audits, and automated security scanning to prevent any double-payouts, downline modifications, or unauthorized adjustments.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you provide mobile apps for distributors?
+                        <span class="faq-icon-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we design and develop native Android and iOS mobile applications linked to the same centralized database, allowing distributors to view their downline, track bonuses, and register new members on the go.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How are distributor payouts processed?
+                        <span class="faq-icon-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Our payout system can be integrated with direct bank transfers, UPI, PayPal, or Crypto wallets. You can approve payouts in bulk or set up automatic triggers when members reach specific wallet thresholds.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section reveal" id="contact">
+        <div class="container">
+            <div class="contact-grid-wrapper">
+                <div class="contact-details">
+                    <span class="sub-title">Get In Touch</span>
+                    <h2>Ready to Launch Your MLM Platform?</h2>
+                    <p>Fill out the form to schedule a live system demo, discuss your compensation plan mathematics, or request a custom quote.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="method-card">
+                            <div class="method-icon">📞</div>
+                            <div class="method-info">
+                                <span>Call Anytime</span>
+                                <a href="tel:+917010673773">+91 7010673773</a>
+                            </div>
+                        </div>
+                        <div class="method-card">
+                            <div class="method-icon">✉️</div>
+                            <div class="method-info">
+                                <span>Email Support</span>
+                                <a href="mailto:bestbussinessassociates@gmail.com">bestbussinessassociates@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="method-card">
+                            <div class="method-icon">📍</div>
+                            <div class="method-info">
+                                <span>Coverage Area</span>
+                                <a href="#">Pan-India Service Support</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <form id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="floating-group">
+                                <input type="text" id="contact-name" placeholder=" " required autocomplete="name">
+                                <label for="contact-name">Full Name</label>
+                                <span class="error-msg">Please enter your name</span>
+                            </div>
+                            <div class="floating-group">
+                                <input type="email" id="contact-email" placeholder=" " required autocomplete="email">
+                                <label for="contact-email">Email Address</label>
+                                <span class="error-msg">Please enter a valid email</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-group">
+                            <input type="tel" id="contact-phone" placeholder=" " required autocomplete="tel">
+                            <label for="contact-phone">Phone Number (with WhatsApp)</label>
+                            <span class="error-msg">Please enter a valid phone number</span>
+                        </div>
+
+                        <div class="floating-group">
+                            <textarea id="contact-message" placeholder=" " required></textarea>
+                            <label for="contact-message">Tell us about your MLM project/compensation rules...</label>
+                            <span class="error-msg">Please enter your requirements</span>
+                        </div>
+
+                        <button type="submit" class="btn-primary-gradient btn-full" id="submit-btn">
+                            <span>Send Message</span>
+                            <div class="spinner" id="form-spinner"></div>
+                        </button>
+                    </form>
+                    
+                    <!-- SUCCESS DIALOG -->
+                    <div class="form-success" id="form-success">
+                        <div class="success-icon">✓</div>
+                        <h3>Thank You!</h3>
+                        <p>Your message has been sent successfully. An MLM software architect will get back to you shortly.</p>
+                        <button class="btn-outline" id="success-reset">Send another message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES MODALS (POPUP DIALOGS) -->
+    <div class="modal-overlay" id="modal-overlay">
+        <!-- Dynamic modals will inject here -->
+        <div class="modal" id="service-modal">
+            <button class="modal-close" id="modal-close" aria-label="Close dialog">&times;</button>
+            <div class="modal-content" id="modal-body">
+                <!-- Javascript will load details dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 <span class="footer-logo">Net<span>Link</span>Pro</span>. All rights reserved. | India's Premier Network Marketing & MLM Software Solutions.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
